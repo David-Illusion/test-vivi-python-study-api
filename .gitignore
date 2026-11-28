@@ -1,0 +1,9 @@
+# 环境变量文件，含 API Key，严禁提交
+.env
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
